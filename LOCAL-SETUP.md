@@ -19,6 +19,8 @@
 
 ## 工具与服务
 
+- 工程执行流程：安装 `engineering-workflow` 后按 [短工程入口](AGENTS-engineering.md) 合并个人或项目指令；只加载适用分支，原有项目规则和专项结束边界继续生效。默认无强制联网、Python或其他AI依赖，缺少能力则使用获准替代并说明覆盖范围。
+- 机械核对：先使用项目现有命令；需要显式文件内容比较时才使用 [可选快照脚本](skills/engineering-workflow/references/file-snapshot.md)。检查命令、相关环境和动态状态是否相同需另有证据，不能只凭哈希跳过验证。
 - SVN：CLI 不在 PATH 时用 `--svn`，提交窗口程序非默认位置用 `prepare --tortoise`；台账始终在工作副本外。
 - SVN 开发测试额外需要 svnadmin；可设置 SVN_TEST_EXE、SVNADMIN_TEST_EXE，未设置时查 PATH，再尝试原便携工具目录。普通 Skill 使用无需 svnadmin。
 - RAG：按 [连接说明](skills/rag-injection/references/connection.md) 使用 PENTEST_KB_* 环境变量指定服务、数据库和集合。默认本机端点不代表服务已部署；当前查询向量契约为1024维，必须与现有集合匹配。

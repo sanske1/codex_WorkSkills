@@ -1,0 +1,4 @@
+interface:
+  display_name: "工程执行流程"
+  short_description: "按任务类型组织实现与排查，保护兼容性、统一同类规则并减少重复检查"
+  default_prompt: "使用 $engineering-workflow 处理当前工程任务，选择适用流程，记录边界、证据和结束条件。"
