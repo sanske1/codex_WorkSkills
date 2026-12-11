@@ -1,0 +1,4 @@
+interface:
+  display_name: "RAG Injection 内网风险检查"
+  short_description: "结合 已配置的知识库开展有明确范围的内网风险检查与证据整理"
+  default_prompt: "使用 $rag-injection 检查知识库状态，并协助检查我指定的内网目标、整理证据和修复建议。"

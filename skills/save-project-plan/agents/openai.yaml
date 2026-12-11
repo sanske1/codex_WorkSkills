@@ -1,0 +1,3 @@
+interface:
+  display_name: "方案保存与归档"
+  short_description: "保存架构与工作流讨论，按日期命名、分级归档，并区分已定方案和待讨论建议"

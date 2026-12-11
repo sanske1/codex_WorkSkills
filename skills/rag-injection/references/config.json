@@ -1,0 +1,8 @@
+{
+  "PENTEST_KB_MILVUS_URI": "http://127.0.0.1:19530",
+  "PENTEST_KB_MILVUS_DB_NAME": "default",
+  "PENTEST_KB_OLLAMA_HOST": "http://127.0.0.1:11434",
+  "PENTEST_KB_EMBED_MODEL": "bge-m3",
+  "PENTEST_KB_COLLECTION": "security_knowledge",
+  "PENTEST_KB_LESSONS_COLLECTION": "security_lessons"
+}

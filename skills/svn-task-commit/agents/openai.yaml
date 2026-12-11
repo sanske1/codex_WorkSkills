@@ -1,0 +1,6 @@
+interface:
+  display_name: "SVN 任务台账"
+  short_description: "按台账打开提交页面、预选文件并填日志，说明文件后结束"
+  default_prompt: "使用 $svn-task-commit 维护当前任务台账；我说提交时，按台账打开 TortoiseSVN 提交页面，选好文件并填好日志，在聊天中说明选择了什么文件，到此结束，不做后续核验。"
+policy:
+  allow_implicit_invocation: true
